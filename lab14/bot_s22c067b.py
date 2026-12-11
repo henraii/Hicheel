@@ -1,4 +1,4 @@
-BOT_NAME = "Тэвчээртэй шүүгч"
+BOT_NAME = "God bot"
 
 
 def bot_s22c067b(my_history, opp_history, rnd):
